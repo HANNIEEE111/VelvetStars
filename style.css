@@ -1,0 +1,87 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #ffb6c1;
+  color: white;
+  padding: 30px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #ff4081;
+  margin-top: 40px;
+}
+
+.intro, .proceso, .botones {
+  padding: 20px;
+  margin: 20px;
+  background: #fff0f5;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.galeria {
+  background-color: #ffe4e1;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 30px;
+}
+
+.imagenes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.imagenes img {
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.imagenes img:hover {
+  transform: scale(1.1);
+}
+
+ol {
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto;
+  color: #555;
+}
+
+button {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1em;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #ff4081;
+}
+
+footer {
+  background-color: #ffb6c1;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
